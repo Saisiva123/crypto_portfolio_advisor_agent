@@ -1,0 +1,13 @@
+{
+  "dependencies": [
+    ".",
+    "langchain_openai"
+  ],
+  "graphs": {
+    "agent": "./agent.py:create_agent"
+  },
+  "env": "./.env",
+  "http": {
+    "app": "./webapp.py:app"
+  }
+}
